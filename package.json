@@ -1,0 +1,10 @@
+{
+  "name": "@bryancodesjs/design-tokens",
+  "version": "1.0.0",
+  "main": "tokens.json",
+  "files": [
+    "tokens.json"
+  ],
+  "type": "module",
+  "private": false
+}
